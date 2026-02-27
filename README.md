@@ -1,44 +1,63 @@
 # Common Algorithms in Python
 
-This repository contains implementations of common algorithms in Python, categorized into different modules based on their type (e.g., sorting, searching, etc.). The repository also includes corresponding tests using pytest.
+Reference implementations of common algorithms with tests, organized by algorithm family.
 
-## Algorithms
+## Status
+
+- Active maintenance
+- Educational and interview-prep reference with practical code organization
+
+## Implemented Algorithms
 
 ### Sorting
+
 - [Bubble Sort](src/sorting/bubble_sort.py)
+- [Merge Sort](src/sorting/merge_sort.py)
 - [Quick Sort](src/sorting/quick_sort.py)
 
 ### Searching
+
 - [Linear Search](src/searching/linear_search.py)
 - [Binary Search](src/searching/binary_search.py)
 
 ### Graph Algorithms
+
 - [Dijkstra](src/graph_algorithms/dijkstra.py)
+- [A*](src/graph_algorithms/a_star.py)
 
-## Getting Started
+## Project Layout
 
-1. Clone the repository: git clone https://github.com/yourusername/common_algorithms.git
+```text
+common-algorithms/
+├── src/
+│   ├── sorting/
+│   ├── searching/
+│   └── graph_algorithms/
+└── tests/
+```
 
+## Quickstart
 
-2. Change to the repository directory:
-    - cd common_algorithms
+```bash
+git clone https://github.com/tonianev/common-algorithms.git
+cd common-algorithms
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -U pip pytest
+```
 
-3. Install the required dependencies:
-    - pip install -r requirements.txt
+## Run Tests
 
+```bash
+pytest -q
+```
 
-_NOTE: It's recommended to use a virtual environment to manage dependencies._
+## Design Goals
 
-4. Run the tests using pytest:
+- Keep implementations readable and focused
+- Include tests for correctness and regressions
+- Keep structure extensible for adding new algorithms
 
+## License
 
-## Contributing
-
-Contributions are welcome! If you'd like to add more algorithms or improve existing ones, please follow these steps:
-
-1. Fork the repository.
-2. Create a new branch for your changes.
-3. Implement the new algorithm or make changes to existing ones.
-4. Add corresponding tests.
-5. Ensure all tests pass.
-6. Commit your changes and open a pull request.
+MIT. See [LICENSE](LICENSE).
